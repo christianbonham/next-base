@@ -1,0 +1,7 @@
+NEXT_PUBLIC_APP_NAME='App Name'
+NEXT_PUBLIC_SUPABASE_URL=[your supabase url]
+# NEXT_PUBLIC_SUPABASE_ANON_KEY=[anon key]
+NEXT_PUBLIC_SUPABASE_CLIENT_KEY=[supabase public key]
+
+# do not send this to the client
+SUPABASE_SERVER_KEY=sb_secret_CkCwZpfD5FTfPS4paZUJAg_BWWkGfKp
